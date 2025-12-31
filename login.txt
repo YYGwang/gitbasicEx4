@@ -1,2 +1,4 @@
 login init
 login from make
+input func make
+request func make
